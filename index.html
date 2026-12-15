@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore the Token Radar dashboard using fictional protocols and simulated valuations, costs and allocation scenarios.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Token Radar | Interactive demo with simulated data</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./mock.js"></script>
+  <script defer src="./demo.js"></script>
+</head>
+<body>
+  <a class="skip" href="#board">Skip to results</a>
+  <header>
+    <strong class="brand">Token Radar</strong>
+    <nav aria-label="Dashboard">
+      <button data-view="rank" aria-current="page">Valuation ranking</button>
+      <button data-view="allocation">Allocation shortlist</button>
+      <button data-view="peers">Traded sample</button>
+      <button data-view="model">Model illustration</button>
+      <button data-view="ledger">Accounting &amp; comparison</button>
+    </nav>
+    <div class="meta">14 Nov 2026 <b>Simulated data</b></div>
+  </header>
+  <main>
+    <section id="intro"></section>
+    <section id="overview" aria-label="Overview"></section>
+    <div id="tools">
+      <input id="search" type="search" aria-label="Search protocols" placeholder="Protocol, category or chain">
+      <select id="entry" aria-label="Entry status"><option value="">All entries</option></select>
+      <select id="exit" aria-label="Exit path"><option value="">All exit paths</option></select>
+      <select id="sector" aria-label="Category"><option value="">All categories</option></select>
+      <button data-action="clear" class="link">Clear</button>
+      <button id="compare" data-action="compare">Compare (0/4)</button>
+      <button data-action="export">Export CSV</button>
+    </div>
+    <section id="board" tabindex="-1" aria-label="Results"></section>
+    <noscript>Enable JavaScript to explore the fictional dataset locally.</noscript>
+  </main>
+  <footer>Interactive demo · All names, figures and routes are fictional. The original competition snapshot was dated 14 November 2026. No live market data or transactions.</footer>
+  <dialog aria-labelledby="detail-name">
+    <div class="split"><strong class="accent">Token Radar · Simulated data</strong><button data-action="close" aria-label="Close dialog">Close ×</button></div>
+    <div id="detail"></div>
+  </dialog>
+</body>
+</html>
